@@ -1,0 +1,2 @@
+# THREATGUARD-AI-POWERED-MALICIOUS-URL-AND-SCAM-CONTENT-DETECTION-SYSTEM
+ThreatGuard is an AI-powered cybersecurity web application built with Flask and Google Gemini AI that detects malicious URLs and identifies scam content from PDF and TXT files. The project features a modern user interface, secure API integration, and intelligent threat analysis to help users recognize phishing, malware, defacement.
